@@ -1,0 +1,76 @@
+:root {
+    --text-align-center: center;
+    --display-flex: flex;
+    --position-relative: relative;
+}
+
+
+body {
+    display: var(--display-flex);
+    height: 100vh;
+    background-color: hsl(212, 45%, 89%);
+    justify-content: center;
+    align-items: center;
+}
+
+.conteiner {
+    position: var(--position-relative);
+    display: var(--display-flex);
+    width: 300px    ;
+    height: 480px;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 18px;
+    box-shadow: 0 16px 24px rgba(0, 0, 0, 0.08);
+}
+
+.qr-code__div-image {
+    position: var(--position-relative);
+    width: 90%;
+    height: 55%;
+    margin-top: 5%;
+}
+
+.qr-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 11px;
+}
+
+.text--div__under-qr-code {
+    position: var(--position-relative);
+    display: var(--display-flex);
+    width: 100%;
+    height: 44%;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: var(--text-align-center);
+}
+
+.text--div__under-qr-code p {
+    position: var(--position-relative);
+    width: 80%;
+    font-size: 15px;
+    margin-bottom: 15%;
+    text-align: var(--text-align-center);
+    color: hsl(216, 15%, 48%);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.text--div__under-qr-code h3 {
+    position: var(--position-relative);
+    width: 80%;
+    margin-top: 7%;
+    text-align: center;
+    color: hsl(218, 44%, 22%);
+    font-size: 21px;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
